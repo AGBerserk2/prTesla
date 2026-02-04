@@ -1,0 +1,180 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Contenedor principal */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  height: 55px;
+}
+
+/* Logo */
+.logo {
+  align-items: center;
+  padding-left: 33px;
+}
+
+.tesla-icon {
+  height: 0.8rem;
+  width: auto;
+}
+
+/* Menú central */
+.menu ul {
+  margin-left: -5rem;
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  padding: 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #484848;
+  font-weight: 600;
+  font-size: 0.89rem;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: #777;
+}
+
+/* Iconos del lado derecho */
+.icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.img1 {
+  height: 80vh;
+  width: 100%;
+  background-image: url("/img/image.png");
+  background-size: cover;
+  /* Escala la imagen para cubrir todo el fondo */
+  background-position: center;
+  /* Centra la imagen */
+  background-repeat: no-repeat;
+  
+}
+
+.contenido {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 27px;
+}
+
+.img1 a {
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  text-decoration: underline;
+}
+
+.barraFija {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 2.5rem;
+  background-color: white;
+  padding-top: 1%;
+  text-align: center;
+}
+
+.Botones {
+  font-weight: 700;
+  color: #777;
+  height: 2.09rem;
+  width: 14rem;
+  background-color: rgb(241, 241, 241);
+  border-radius: 5px;
+  border-width: 1px;
+  border-color: #c3c3c3;
+  font-size: 13px;
+  margin: 0 1.5%;
+}
+
+.Botones:hover {
+  transition: 0.2s;
+  background-color: #d5caca;
+}
+
+.divbotonesCentrales {
+  padding-top: 3%;
+  display: flex;
+  justify-content: center;
+}
+
+.botonesCentrales {
+  height: 3rem;
+  width: 15rem;
+  border-radius: 7px;
+  color: white;
+  background-color: rgb(16, 119, 222);
+  border-style: none;
+  margin: 0 0.3%;
+  font-size: 15px;
+}
+
+.botonesCentrales:hover {
+  background-color: rgb(55, 55, 255);
+}
+
+.segundasOpciones{
+  display: flex;
+  margin-top: 30px;
+  margin-left: 30px;
+  margin-bottom: 30px;
+  margin-right: 20rem;
+  border-radius: 10px;
+}
+.img2 {
+  display: block;
+  height: 80vh;
+  background-image: url("/img/img2.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.divcontentimg2{
+  color: white;
+  font-size: 3rem;
+  padding-top: 13%;
+}
+.divcontentimg2 a{
+  color: white;
+  font-size: 15px;
+}
+.btnimg2 {
+  height: 3rem;
+  width: 15rem;
+  border-radius: 7px;
+  color: rgb(0, 0, 0);
+  background-color: rgb(254, 254, 255);
+  border-style: none;
+  margin: 0 0.3%;
+  font-size: 15px;
+}
+.btnimg2:hover{
+  background-color: #c0c0c0;
+}
+.img3{
+  background-image: url("/img/image.png");
+  height: 80vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
